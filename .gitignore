@@ -1,0 +1,50 @@
+# Vivado build caches and generated project directories
+*.runs/
+*.cache/
+*.sim/
+*.ip_user_files/
+*.hw/
+*.gen/
+*.srcs/
+.runs/
+.cache/
+.sim/
+.ip_user_files/
+.hw/
+.gen/
+.Xil/
+
+# Vivado logs, journals, and binary outputs
+*.jou
+*.log
+*.str
+*.pb
+*.xpr
+*.bit
+*.bin
+*.ltx
+*.xsa
+*.hdf
+vivado_pid*.debug
+
+# Vitis / SDK build artifacts
+Debug/
+Release/
+*.elf
+*.o
+*.d
+
+# Large simulation/test memory artifacts (regenerate via MATLAB/Vivado)
+*.mem
+*.coe
+
+# Video binaries
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# OS / Editor files
+Thumbs.db
+.DS_Store
+desktop.ini
